@@ -1720,7 +1720,7 @@ ul {
 /* ── 3-col service grid ── */
 .svc-grid {
   display: grid;
-  grid-template-columns: repeat(3, 1fr);
+  grid-template-columns: repeat(2, 1fr);
   gap: 20px;
   position: relative;
   z-index: 2;
@@ -1964,11 +1964,6 @@ ul {
     grid-template-columns: 1fr 1fr;
     gap: 16px;
   }
-  .svc-card:nth-child(3) {
-    grid-column: 1 / -1;
-    max-width: calc(50% - 8px);
-    margin-inline: auto;
-  }
   .svc-feat {
     animation: none;
   }
@@ -1983,11 +1978,6 @@ ul {
   .svc-grid {
     grid-template-columns: 1fr;
     gap: 14px;
-  }
-  .svc-card:nth-child(3) {
-    grid-column: auto;
-    max-width: none;
-    margin-inline: 0;
   }
   .svc-body {
     padding: 20px 18px 16px;

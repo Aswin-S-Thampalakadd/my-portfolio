@@ -2,7 +2,7 @@ const JOBS = [
   {
     co: "Word360",
     badge: "Current",
-    role: "Senior Full Stack Engineer — Node.js / TypeScript Lead",
+    role: "Full Stack Developer",
     period: "Jul 2024 – Present · Remote",
     main: true,
     bullets: [

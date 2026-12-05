@@ -1,33 +1,42 @@
 import img from '../assets/Images/african-american-skilled-analyst-reviewing-monthly-revenue-balance.jpg'
 import img1 from '../assets/Images/data-center-computer-systems-controlling-network-resources-closeup.webp'
 import img2 from '../assets/Images/teleworker-using-laptop-coding-software-developing.webp'
+import img3 from '../assets/Images/rm373batch5-18a.jpg'
 
 
 const SERVICES = [
   {
     num: '01',
-    name: 'Backend & APIs',
-    cat: 'Engineering',
-    desc: 'Scalable REST and event-driven services with Node.js, Express, NestJS and Python FastAPI — clean contracts, solid data models, real production load.',
-    tech: ['Node.js', 'NestJS', 'FastAPI', 'PostgreSQL'],
-    img: img,
+    name: 'Web Development',
+    cat: 'Frontend',
+    desc: 'Fast, responsive and accessible web applications with polished interfaces, strong SEO foundations and a reliable, maintainable codebase.',
+    tech: ['React', 'Next.js', 'Vue.js', 'TypeScript'],
+    img: img2,
   },
   {
     num: '02',
-    name: 'Cloud-Native Architecture',
-    cat: 'AWS & Microservices',
-    desc: 'Modernizing legacy monoliths into microservices on AWS — ECS, Lambda, Step Functions and S3 — improving reliability and operational performance by 35%.',
-    tech: ['AWS ECS', 'Lambda', 'Step Functions', 'Docker'],
-    img: img1,
-    featured: true,
+    name: 'Mobile App Development',
+    cat: 'Cross-Platform',
+    desc: 'Smooth mobile experiences for Android and iOS, built around intuitive navigation, reusable components and dependable API integrations.',
+    tech: ['React Native', 'Flutter', 'REST APIs', 'Firebase'],
+    img: img,
   },
   {
     num: '03',
-    name: 'DevSecOps & CI/CD',
-    cat: 'Delivery',
-    desc: 'Automated pipelines, SonarQube static analysis and test coverage with Jest, Mocha and Cypress — shipping fast without loosening security standards.',
-    tech: ['GitHub Actions', 'SonarQube', 'Cypress', 'Jest'],
-    img: img2,
+    name: 'Backend Development',
+    cat: 'APIs & Services',
+    desc: 'Secure, scalable REST and event-driven backends with clean API contracts, efficient data models and real-world production performance.',
+    tech: ['Node.js', 'NestJS', 'FastAPI', 'PostgreSQL'],
+    img: img1,
+  },
+  {
+    num: '04',
+    name: 'Architecture & Cloud Solutions',
+    cat: 'System Design',
+    desc: 'Practical system architecture for cloud-native platforms, microservices and distributed workloads designed for scale, resilience and observability.',
+    tech: ['AWS', 'Microservices', 'Docker', 'Kafka'],
+    img: img3,
+    featured: true,
   },
 ];
 
