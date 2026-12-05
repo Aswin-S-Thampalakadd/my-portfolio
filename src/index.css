@@ -3288,6 +3288,23 @@ a.ct-val:hover {
   transform: translateY(-2px);
   box-shadow: var(--shC);
 }
+.ct-sbtn:disabled {
+  cursor: wait;
+  opacity: 0.7;
+  transform: none;
+  box-shadow: none;
+}
+.ct-form-status {
+  margin-top: 14px;
+  font-size: 13px;
+  line-height: 1.5;
+}
+.ct-form-status.success {
+  color: #6ee7b7;
+}
+.ct-form-status.error {
+  color: #fca5a5;
+}
 @media (max-width: 860px) {
   .ct-grid {
     grid-template-columns: 1fr;

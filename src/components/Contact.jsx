@@ -8,15 +8,42 @@ const INFO = [
 
 export default function Contact() {
   const [f, setF] = useState({ name: '', email: '', subject: '', message: '' });
-  const [sent, setSent] = useState(false);
+  const [status, setStatus] = useState({ type: '', message: '' });
 
   const onChange = (e) => setF((p) => ({ ...p, [e.target.name]: e.target.value }));
-  const onSubmit = (e) => {
+  const onSubmit = async (e) => {
     e.preventDefault();
-    const url = `mailto:aswins.dev6477@gmail.com?subject=${encodeURIComponent(f.subject || 'Portfolio Enquiry')}&body=${encodeURIComponent(`Name: ${f.name}\nEmail: ${f.email}\n\n${f.message}`)}`;
-    window.location.href = url;
-    setSent(true);
-    setTimeout(() => setSent(false), 5000);
+    setStatus({ type: 'sending', message: 'Sending your message...' });
+
+    try {
+      const response = await fetch('https://formsubmit.co/ajax/aswins.dev6477@gmail.com', {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+          Accept: 'application/json',
+        },
+        body: JSON.stringify({
+          ...f,
+          _subject: `Portfolio enquiry: ${f.subject || 'New message'}`,
+          _template: 'table',
+        }),
+      });
+      const result = await response.json();
+
+      if (!response.ok || (result.success !== true && result.success !== 'true')) {
+        throw new Error(result.message || 'The message could not be sent. Please try again.');
+      }
+
+      setF({ name: '', email: '', subject: '', message: '' });
+      setStatus({ type: 'success', message: 'Message sent successfully. I’ll be in touch soon!' });
+    } catch (error) {
+      setStatus({
+        type: 'error',
+        message: error instanceof Error
+          ? error.message
+          : 'The message could not be sent. Please try again.',
+      });
+    }
   };
 
   return (
@@ -59,7 +86,7 @@ export default function Contact() {
           </div>
 
           {/* Form */}
-          <form className="ct-form rev-r d2" onSubmit={onSubmit} noValidate>
+          <form className="ct-form rev-r d2" onSubmit={onSubmit}>
             <div className="ct-form-row">
               <div className="ct-grp">
                 <label htmlFor="ct-name" className="ct-lbl2">Name</label>
@@ -83,9 +110,14 @@ export default function Contact() {
                 placeholder="Tell me about your project or opportunity..."
                 className="ct-txt" value={f.message} onChange={onChange} />
             </div>
-            <button type="submit" className="ct-sbtn">
-              {sent ? '✓ Opening Email...' : 'Send Message →'}
+            <button type="submit" className="ct-sbtn" disabled={status.type === 'sending'}>
+              {status.type === 'sending' ? 'Sending...' : 'Send Message →'}
             </button>
+            {status.message && (
+              <p className={`ct-form-status ${status.type}`} role={status.type === 'error' ? 'alert' : 'status'}>
+                {status.message}
+              </p>
+            )}
           </form>
         </div>
       </div>
