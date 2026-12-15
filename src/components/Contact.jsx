@@ -1,7 +1,7 @@
 import { useState } from 'react';
 
 const INFO = [
-  { icon: '📧', label: 'Email', value: 'aswins.dev6477@gmail.com', href: 'mailto:aswins.dev6477@gmail.com' },
+  // { icon: '📧', label: 'Email', value: 'aswins.dev6477@gmail.com', href: 'mailto:aswins.dev6477@gmail.com' },
   { icon: '📱', label: 'Phone', value: '+91 95263 74812', href: 'tel:+919526374812' },
   { icon: '📍', label: 'Location', value: 'Kochi, Kerala, India', href: null },
 ];
@@ -79,9 +79,9 @@ export default function Contact() {
               <a href="https://linkedin.com/in/aswin-s-697922427" target="_blank" rel="noopener noreferrer"
                 className="ct-soc" aria-label="LinkedIn">in</a>
               {/* TODO: replace with Aswin's actual GitHub profile URL */}
-              <a href="https://github.com/" target="_blank" rel="noopener noreferrer"
+              {/* <a href="https://github.com/" target="_blank" rel="noopener noreferrer"
                 className="ct-soc" aria-label="GitHub">gh</a>
-              <a href="mailto:aswins.dev6477@gmail.com" className="ct-soc" aria-label="Email">@</a>
+              <a href="mailto:aswins.dev6477@gmail.com" className="ct-soc" aria-label="Email">@</a> */}
             </div>
           </div>
 

@@ -33,13 +33,13 @@ export default function Skills() {
             </div>
 
             <div className="skp-foot">
-              <div className="skp-email">
+              {/* <div className="skp-email">
                 <svg width="12" height="12" viewBox="0 0 12 12" fill="currentColor" aria-hidden="true">
                   <rect x="1" y="2" width="10" height="8" rx="1.5" fill="none" stroke="currentColor" strokeWidth="1.1"/>
                   <path d="M1 3.5L6 7l5-3.5" stroke="currentColor" strokeWidth="1.1" fill="none"/>
                 </svg>
                 aswins.dev6477@gmail.com
-              </div>
+              </div> */}
               <div className="skp-badge" aria-hidden="true">
                 <svg viewBox="0 0 72 72" className="skp-bsvg">
                   <path id="skcp" d="M36,36 m-26,0 a26,26 0 1,1 52,0 a26,26 0 1,1 -52,0" fill="none"/>
